@@ -356,10 +356,9 @@
             minDeg = m * 6;
             hourDeg = (h % 12) * 30 + m * 0.5;
           } else {
-            var secFloat = s + ms / 1000;
-            var minFloat = m + secFloat / 60;
+            var minFloat = m + s / 60;
             var hourFloat = (h % 12) + minFloat / 60;
-            secDeg = secFloat * 6;
+            secDeg = s * 6;
             minDeg = minFloat * 6;
             hourDeg = hourFloat * 30;
           }
